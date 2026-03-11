@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "harness": {
-      "command": "/path/to/harness-mcp",
-      "args": ["stdio"],
+      "command": "npx",
+      "args": ["harness-mcp-v2"],
       "env": {
         "HARNESS_ACCOUNT_ID": "${HARNESS_ACCOUNT_ID}",
         "HARNESS_ORG_ID": "${HARNESS_ORG_ID}",
